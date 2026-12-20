@@ -187,6 +187,10 @@ for (x1,y1,x2,y2) in [(400,462,268,438),(402,484,272,492),(404,504,292,540),
 polygon([(238,858),(300,846),(312,884),(250,896)], (245,166,120))
 polygon([(248,862),(294,854),(302,880),(256,888)], (255,205,170))
 
+# warm key-light glow behind the cat, softens the flat background
+for r in range(420, 0, -12):
+    ellipse(512, 430, r, int(r * 0.82), (255, 214, 160), a=0.004)
+
 # gentle vignette
 for y in range(H):
     for x in range(0, W, 4):
